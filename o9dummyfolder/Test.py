@@ -1,3 +1,4 @@
+import boto3
 class Test:
     def __init__(self, name):
         self.name = name
@@ -20,3 +21,4 @@ class Test:
     def show_msg():
         msg = "########################################## This is a test message ######################################"
         return msg
+
